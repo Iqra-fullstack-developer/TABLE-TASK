@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Poppins, Arial, sans-serif;
+    background:#f4f6f9;
+    padding: 0px 75px 0px 25px ;
+}
+/* .frontend{
+    inset: 10px;
+} */
+.table-card{
+    background:white;
+    border-radius:14px;
+    padding:22px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.07);
+    width:100%;
+    overflow:hidden; /* No Scroll */
+    }
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+th{
+    background:#1f4e78;         /* Professional Navy Blue */
+    color:white;
+    padding:12px;
+    font-size:15px;
+    text-align:center;
+    letter-spacing:0.8px;
+}
+td{
+    padding:12px;
+    border-bottom:1px solid #e5e7eb;
+    background:white;
+
+    /* Responsive Behavior */
+    white-space: normal;
+    word-break: break-word;
+    text-align:center;
+}
+tr{
+    transition:0.25s ease;
+}
+tr:hover{
+    background-color:   #4000bf;
+    transform:scale(1.01);
+}
+.badge{
+    padding:6px 12px;
+    font-size:13px;
+    border-radius:20px;
+    color:white;
+    display:inline-block;
+}
+.present{ 
+    background:#28a745; 
+}
+.absent{ 
+    background:#d9534f; 
+}
+.late{ 
+    background:#f0ad4e; 
+}
+.dept{
+    padding:5px 10px;
+    border-radius:8px;
+    background:#dde7f3;
+    color:#1f4e78;
+    font-weight:600;
+    font-size:13px;
+}
